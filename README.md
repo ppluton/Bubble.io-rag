@@ -23,6 +23,8 @@ The entire Bubble documentation is exported, chunked, and embedded. When you ask
 
 ---
 
+![Screenshot](public/SCR-20260308-ryyi.jpeg)
+
 ## Features
 
 - **RAG pipeline** — cosine-similarity search over pre-computed embeddings, top-5 chunk retrieval
@@ -51,17 +53,17 @@ Client (React)          Server (Next.js API Route)          LLM Provider
 
 ## Tech stack
 
-| Layer | Technology |
-|-------|-----------|
-| Runtime | Bun |
-| Framework | Next.js 15 (App Router) |
-| Frontend | React 19, Tailwind CSS 4 |
-| LLM SDKs | `@anthropic-ai/sdk`, `openai`, `@mistralai/mistralai` |
-| Free fallback | OpenRouter API (Gemma 3, Mistral Small, Llama 3.3) |
-| Embeddings | Mistral Embed (pre-computed, stored as JSON) |
-| Diagrams | Mermaid.js |
-| Linting | Biome |
-| Language | TypeScript 5 |
+| Layer         | Technology                                            |
+| ------------- | ----------------------------------------------------- |
+| Runtime       | Bun                                                   |
+| Framework     | Next.js 15 (App Router)                               |
+| Frontend      | React 19, Tailwind CSS 4                              |
+| LLM SDKs      | `@anthropic-ai/sdk`, `openai`, `@mistralai/mistralai` |
+| Free fallback | OpenRouter API (Gemma 3, Mistral Small, Llama 3.3)    |
+| Embeddings    | Mistral Embed (pre-computed, stored as JSON)          |
+| Diagrams      | Mermaid.js                                            |
+| Linting       | Biome                                                 |
+| Language      | TypeScript 5                                          |
 
 ## Getting started
 
